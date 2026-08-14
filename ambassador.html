@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambassador | Beyond the Ribbon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="form-page">
+        <a href="index.html" class="back-link">← Back</a>
+        <header class="form-header">
+            <div class="logo">
+             <img src="image/logo.jpg" alt="Beyond the Ribbon logo">
+        </div>
+            <h1>Become an Ambassador</h1>
+            <p>
+                Represent Beyond the Ribbon in your school or community
+                and help us spread cancer awareness, education, and empowerment.
+            </p>
+        </header>
+        <form class="ambassador-form"
+              action="https://formspree.io/f/xnpazrwg"
+              method="post">
+            <!-- PERSONAL INFORMATION -->
+            <div class="form-section">
+                <h2>Personal Information</h2>
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your full name"
+                    required
+                >
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    required
+                >
+                <label for="age">Age</label>
+                <input
+                    type="number"
+                    id="age"
+                    name="age"
+                    min="13"
+                    max="100"
+                    placeholder="Your age"
+                    required
+                >
+                <label for="country">Country</label>
+                <input
+                    type="text"
+                    id="country"
+                    name="country"
+                    placeholder="Your country"
+                    required
+                >
+                <label for="school">School / Organization</label>
+                <input
+                    type="text"
+                    id="school"
+                    name="school"
+                    placeholder="Your school or organization"
+                    required
+                >
+                 <label for="instagram">Instagram handle</label>
+                <input
+                    type="text"
+                    id="instagram"
+                    name="instagram"
+                    placeholder="your instagram @"
+                    required
+                >
+                 
+            </div>
+            <!-- ABOUT YOU -->
+            <div class="form-section">
+                <h2>About You</h2>
+                <label for="motivation">
+                    Why would you like to become a Beyond the Ribbon Ambassador?
+                </label>
+                <textarea
+                    id="motivation"
+                    name="motivation"
+                    rows="5"
+                    placeholder="Tell us about your motivation..."
+                    required
+                ></textarea>
+                <label for="experience">
+                    Tell us about any leadership, volunteering, advocacy,
+                    or community experience you have.
+                </label>
+                <textarea
+                    id="experience"
+                    name="experience"
+                    rows="5"
+                    placeholder="Tell us about your experience..."
+                ></textarea>
+            </div>
+            <!-- COMMUNITY -->
+            <div class="form-section">
+                <h2>Your Community</h2>
+                <label for="community">
+                    How would you help spread cancer awareness in your school
+                    or community?
+                </label>
+                <textarea
+                    id="community"
+                    name="community"
+                    rows="5"
+                    placeholder="Tell us your ideas..."
+                    required
+                ></textarea>
+                <label for="reach">
+                    Approximately how many people could you potentially
+                    reach through your school or community?
+                </label>
+                <select id="reach" name="reach" required>
+                    <option value="">Select an option</option>
+                    <option value="Under 25">Under 25</option>
+                    <option value="25-50">25–50</option>
+                    <option value="51-100">51–100</option>
+                    <option value="101-250">101–250</option>
+                    <option value="250+">More than 250</option>
+                </select>
+            </div>
+            <!-- INTERESTS -->
+            <div class="form-section">
+                <h2>What Would You Like to Do?</h2>
+                <p class="small-text">
+                    Select the areas you would be most interested in.
+                </p>
+                <label class="checkbox">
+                    <input
+                        type="checkbox"
+                        name="interest"
+                        value="Awareness Campaigns"
+                    >
+                    Organize Awareness Campaigns
+                </label>
+                <label class="checkbox">
+                    <input
+                        type="checkbox"
+                        name="interest"
+                        value="Social Media"
+                    >
+                    Promote Awareness on Social Media
+                </label>
+                <label class="checkbox">
+                    <input
+                        type="checkbox"
+                        name="interest"
+                        value="School Activities"
+                    >
+                    Organize School Activities
+                </label>
+                <label class="checkbox">
+                    <input
+                        type="checkbox"
+                        name="interest"
+                        value="Community Outreach"
+                    >
+                    Community Outreach
+                </label>
+
+                <label class="checkbox">
+                    <input
+                        type="checkbox"
+                        name="interest"
+                        value="Educational Content"
+                    >
+                    Share Educational Content
+                </label>
+                <label class="checkbox">
+                    <input
+                        type="checkbox"
+                        name="interest"
+                        value="Events"
+                    >
+                    Help Organize Events
+                </label>
+            </div>
+            <!-- AVAILABILITY -->
+            <div class="form-section">
+                <h2>Availability</h2>
+                <label for="hours">
+                    Approximately how much time could you dedicate
+                    to your ambassador role?
+                </label>
+                <select id="hours" name="hours" required>
+                    <option value="">Select an option</option>
+                    <option value="1-2 hours">1–2 hours per week</option>
+                    <option value="3-5 hours">3–5 hours per week</option>
+                    <option value="6-10 hours">6–10 hours per week</option>
+                    <option value="10+ hours">More than 10 hours per week</option>
+                </select>
+                <label for="availability">
+                    Tell us anything important about your availability.
+                </label>
+                <textarea
+                    id="availability"
+                    name="availability"
+                    rows="4"
+                    placeholder="Optional"
+                ></textarea>
+            </div>
+            <!-- FINAL MESSAGE -->
+            <div class="form-section">
+                <h2>Anything Else?</h2>
+                <label for="message">
+                    Is there anything else you'd like us to know?
+                </label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Optional"
+                ></textarea>
+            </div>
+            <button type="submit">
+                Submit Ambassador Application
+            </button>
+        </form>
+    </main>
+    <footer>
+        <p>© 2026 Beyond the Ribbon</p>
+        <p>Awareness • Education • Empowerment</p>
+    </footer>
+</body>
+</html>

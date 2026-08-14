@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer | Beyond the Ribbon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="form-page">
+        <a href="index.html" class="back-link">← Back</a>
+        <header class="form-header">
+           <div class="logo">
+             <img src="image/logo.jpg" alt="Beyond the Ribbon logo">
+        </div>
+            <h1>Become a Volunteer</h1>
+            <p>
+                Join Beyond the Ribbon and help us spread cancer awareness,
+                education, and empowerment.
+            </p>
+        </header>
+        <form class="volunteer-form"
+              action="https://formspree.io/f/xgawzqdv"
+              method="post">
+
+            <!-- PERSONAL INFORMATION -->
+
+            <div class="form-section">
+                <h2>Personal Information</h2>
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your full name"
+                    required
+                >
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    required
+                >
+                <label for="age">Age</label>
+                <input
+                    type="number"
+                    id="age"
+                    name="age"
+                    min="12"
+                    max="60"
+                    placeholder="Your age"
+                    required
+                >
+                <label for="country">Country</label>
+                <input
+                    type="text"
+                    id="country"
+                    name="country"
+                    placeholder="Your country"
+                    required
+                >
+                <label for="school">School / Organization</label>
+                <input
+                    type="text"
+                    id="school"
+                    name="school"
+                    placeholder="Optional"
+                >
+                 <label for="instagram">Instagram handle</label>
+                <input
+                    type="text"
+                    id="instagram"
+                    name="instagram"
+                    placeholder="your instagram @"
+                    required
+                >
+            </div>
+            
+
+            <!-- ABOUT YOU -->
+            <div class="form-section">
+                <h2>About You</h2>
+                <label for="reason">
+                    Why would you like to volunteer with Beyond the Ribbon?
+                </label>
+                <textarea
+                    id="reason"
+                    name="reason"
+                    rows="5"
+                    placeholder="Tell us a little about your motivation..."
+                    required
+                ></textarea>
+                <label for="experience">
+                    Do you have any previous volunteering or relevant experience?
+                </label>
+                <textarea
+                    id="experience"
+                    name="experience"
+                    rows="4"
+                    placeholder="Tell us about your experience..."
+                ></textarea>
+            </div>
+            <!-- AREAS OF INTEREST -->
+            <div class="form-section">
+                <h2>How Would You Like to Help?</h2>
+                <p class="small-text">
+                    Select the areas that interest you.
+                </p>
+                <label class="checkbox">
+                    <input type="checkbox" name="interest" value="Awareness">
+                    Awareness & Education
+                </label>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="interest" value="Social Media">
+                    Social Media
+                </label>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="interest" value="Design">
+                    Graphic Design
+                </label>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="interest" value="Research">
+                    Research
+                </label>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="interest" value="Writing">
+                    Writing & Content
+                </label>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="interest" value="Community Outreach">
+                    Community Outreach
+                </label>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="interest" value="Technology">
+                    Technology / Website
+                </label>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="interest" value="Events">
+                    Events & Campaigns
+                </label>
+            </div>
+            <!-- AVAILABILITY -->
+            <div class="form-section">
+                <h2>Availability</h2>
+                <label for="hours">
+                    Approximately how many hours could you contribute per week?
+                </label>
+                <select id="hours" name="hours" required>
+                    <option value="">Select an option</option>
+                    <option value="1-2">1–2 hours</option>
+                    <option value="3-5">3–5 hours</option>
+                    <option value="6-10">6–10 hours</option>
+                    <option value="10+">More than 10 hours</option>
+                </select>
+                <label for="availability">
+                    Is there anything about your availability we should know?
+                </label>
+                <textarea
+                    id="availability"
+                    name="availability"
+                    rows="4"
+                    placeholder="Optional"
+                ></textarea>
+            </div>
+            <!-- FINAL MESSAGE -->
+
+            <div class="form-section">
+
+                <h2>Anything Else?</h2>
+
+                <label for="message">
+                    Is there anything else you'd like us to know?
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Optional"
+                ></textarea>
+            </div>
+            <button type="submit">
+                Submit Application
+            </button>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2026 Beyond the Ribbon</p>
+        <p>Awareness • Education • Empowerment</p>
+    </footer>
+</body>
+</html>

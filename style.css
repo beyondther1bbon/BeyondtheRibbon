@@ -1,0 +1,577 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+
+    color: #4b2929;
+
+    background: #fbf4ee;
+}
+.email {
+    display: inline-block;
+
+    margin-top: 25px;
+
+    color: rgb(204, 174, 191);
+
+    font-size: 21px;
+
+    text-decoration: none;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.hero {
+    text-align: center;
+
+    padding: 55px 20px 35px;
+}
+
+.logo {
+    width: 180px;
+    height: 180px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+.hero p {
+    color: #7b4b55;
+
+    font-size: 15px;
+
+    letter-spacing: 0.3px;
+}
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+main {
+    width: 90%;
+    max-width: 600px;
+
+    margin: auto;
+}
+
+
+.section {
+    padding: 28px 0;
+
+    text-align: center;
+
+    border-top: 1px solid #d9a6ad;
+}
+
+
+.section h2 {
+    color: #9b5967;
+
+    font-size: 16px;
+
+    font-weight: 500;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 20px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.card {
+    padding: 25px;
+
+    background: #f3e2df;
+
+    border: 1px solid #d8a1aa;
+
+    border-radius: 20px;
+
+    box-shadow: 0 6px 20px rgba(91, 48, 48, 0.08);
+}
+
+
+.card a {
+    display: block;
+
+    margin: 12px 0;
+
+    color: #633838;
+
+    font-size: 16px;
+
+    text-decoration: underline;
+
+    transition: 0.3s ease;
+}
+
+
+.card a:hover {
+    color: #b45d70;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+
+    padding: 45px 20px;
+
+    color: #8a6268;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding-top: 40px;
+    }
+
+    .logo {
+        width: 155px;
+        height: 155px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+     .form-page {
+        width: 92%;
+
+        padding-top: 30px;
+    }
+
+    .form-header h1 {
+        font-size: 28px;
+    }
+
+    .form-header p {
+        font-size: 14px;
+    }
+
+    .form-section {
+        padding: 23px 20px;
+
+        border-radius: 20px;
+    }
+
+    .form-section h2 {
+        font-size: 18px;
+    }
+     .ambassador-form .form-section {
+        padding: 23px 20px;
+    }
+
+}
+
+
+
+/* =================================
+   VOLUNTEER APPLICATION PAGE
+================================= */
+
+.form-page {
+    width: 90%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 40px 0 60px;
+}
+
+/* BACK BUTTON */
+
+.back-link {
+    display: inline-block;
+
+    margin-bottom: 35px;
+
+    color: rgb(228, 177, 206);
+    text-decoration: none;
+
+    font-size: 14px;
+
+    opacity: 0.85;
+
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    opacity: 0.6;
+}
+
+
+/* FORM HEADER */
+
+.form-header {
+    text-align: center;
+
+    margin-bottom: 45px;
+}
+
+.form-header .logo {
+    margin-bottom: 20px;
+}
+
+.form-header h1 {
+    font-size: 34px;
+
+    margin-bottom: 15px;
+}
+
+.form-header p {
+    max-width: 550px;
+
+    margin: auto;
+
+    line-height: 1.7;
+
+    font-size: 15px;
+
+    opacity: 0.88;
+}
+
+
+/* FORM */
+
+.volunteer-form {
+    display: flex;
+    flex-direction: column;
+
+    gap: 25px;
+}
+
+
+/* FORM SECTIONS */
+
+.form-section {
+    padding: 30px;
+
+    background: rgba(255, 255, 255, 0.18);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    border-radius: 24px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.form-section h2 {
+    font-size: 20px;
+
+    margin-bottom: 25px;
+}
+
+
+/* LABELS */
+
+.form-section label {
+    display: block;
+
+    margin-top: 18px;
+    margin-bottom: 8px;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+
+/* INPUTS */
+
+.form-section input[type="text"],
+.form-section input[type="email"],
+.form-section input[type="number"],
+.form-section textarea,
+.form-section select {
+
+    width: 100%;
+
+    padding: 13px 15px;
+
+    border: 1px solid rgba(255, 255, 255, 0.45);
+
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.9);
+
+    color: #263754;
+
+    font-size: 14px;
+
+    font-family: inherit;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+
+/* FOCUS */
+
+.form-section input:focus,
+.form-section textarea:focus,
+.form-section select:focus {
+
+    border-color: white;
+
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2);
+}
+
+
+/* TEXTAREA */
+
+.form-section textarea {
+    resize: vertical;
+
+    min-height: 100px;
+}
+
+
+/* PLACEHOLDER */
+
+.form-section input::placeholder,
+.form-section textarea::placeholder {
+    color: #777;
+}
+
+
+/* SMALL TEXT */
+
+.small-text {
+    margin-bottom: 15px;
+
+    font-size: 13px;
+
+    opacity: 0.75;
+}
+
+
+/* CHECKBOXES */
+
+.form-section label.checkbox {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 12px 0;
+
+    cursor: pointer;
+}
+
+.checkbox input {
+    width: 17px;
+    height: 17px;
+
+    cursor: pointer;
+}
+
+
+/* SUBMIT BUTTON */
+
+.volunteer-form button {
+
+    width: 100%;
+
+    padding: 16px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: white;
+
+    color: #263754;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.volunteer-form button:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+}
+
+
+/* MOBILE */
+
+/* =================================
+   AMBASSADOR APPLICATION
+================================= */
+
+.ambassador-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+/* Keep all ambassador sections separated */
+
+.ambassador-form .form-section {
+    width: 100%;
+    position: relative;
+}
+
+
+/* Same inputs as the volunteer form */
+
+.ambassador-form input[type="text"],
+.ambassador-form input[type="email"],
+.ambassador-form input[type="number"],
+.ambassador-form textarea,
+.ambassador-form select {
+    width: 100%;
+    padding: 13px 15px;
+
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.9);
+
+    color: #263754;
+
+    font-size: 14px;
+    font-family: inherit;
+
+    outline: none;
+
+    display: block;
+
+    margin-bottom: 5px;
+}
+
+
+/* Textareas */
+
+.ambassador-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+
+/* Labels */
+
+.ambassador-form .form-section label:not(.checkbox) {
+    display: block;
+
+    margin-top: 18px;
+    margin-bottom: 8px;
+
+    line-height: 1.5;
+}
+
+
+/* Checkbox rows */
+
+.ambassador-form .checkbox {
+    display: flex !important;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 12px 0 !important;
+}
+
+.ambassador-form .checkbox input {
+    width: 17px;
+    height: 17px;
+
+    flex-shrink: 0;
+
+    margin: 0;
+}
+
+
+/* Same submit button as Volunteer */
+
+.ambassador-form button {
+    width: 100%;
+
+    padding: 16px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: white;
+
+    color: #263754;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.ambassador-form button:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+   
+
+}
